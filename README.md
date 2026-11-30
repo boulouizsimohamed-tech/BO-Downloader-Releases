@@ -4,7 +4,7 @@
 
 ![BO Downloader Banner](https://github.com/boulouizsimohamed-tech/BO-Downloader-Releases/raw/main/Gemini_Generated_Image.jpeg)
 
-[![Download Latest APK](https://img.shields.io/badge/Download_APK-v1.2.0-amber?style=for-the-badge&logo=android)](https://github.com/boulouizsimohamed-tech/BO-Downloader-Releases/releases/latest)
+[![Download Latest APK](https://img.shields.io/badge/Download_APK-v1.4.0-amber?style=for-the-badge&logo=android)](https://github.com/boulouizsimohamed-tech/BO-Downloader-Releases/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Android-blue?style=for-the-badge&logo=android)
 ![Built With](https://img.shields.io/badge/Built_With-Flutter-02569B?style=for-the-badge&logo=flutter)
 
